@@ -30,7 +30,7 @@ jobs:
       fail-fast: false
       matrix:
         # 仅编译 AX18 精简版
-        CONFIG: [IPQ60XX-AX18-LITE]
+        CONFIG: [IPQ60XX-AX18-OPENCLASH]
         SOURCE: [VIKINGYFY/immortalwrt]
         BRANCH: [main]
 
